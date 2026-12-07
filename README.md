@@ -36,5 +36,18 @@ route print     Displays the IP routing table.
 pathping google.com  Checks network path and packet loss.
 
 # OUTPUT:
+
+<img width="985" height="995" alt="image" src="https://github.com/user-attachments/assets/a2debfde-f617-4e33-8fc0-c513fdbf0c9c" />
+
+<img width="896" height="1007" alt="image" src="https://github.com/user-attachments/assets/211414eb-4917-4457-ac4a-abddf5a4516d" />
+
+<img width="905" height="993" alt="image" src="https://github.com/user-attachments/assets/bf7cb9e7-9ade-4015-b7f5-b79f28b0dc40" />
+
+<img width="1429" height="1002" alt="image" src="https://github.com/user-attachments/assets/086326c2-6fdb-4f7b-b4d2-a2ff0d923687" />
+
+<img width="1013" height="1007" alt="image" src="https://github.com/user-attachments/assets/610d140f-1aa2-4f92-9df5-d70dd078ec98" />
+
+<img width="1352" height="973" alt="image" src="https://github.com/user-attachments/assets/18b07819-dc8d-48dc-8058-25286859480c" />
+
 # RESULT:
 Thus Execution of Network commands Performed
